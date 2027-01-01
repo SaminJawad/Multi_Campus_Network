@@ -1,9 +1,8 @@
-# University of Apex Multi-Campus Network Design
+# Multi-Campus Network Design
 
-**Course:** CSE405 – Computer Networks (Fall-2026)  
+**Course:** CSE405 – Computer Networks <br>
 **Institution:** East West University  
-**Author:** Samin Jawad (2024-3-60-544)  
-**Instructor:** Dr. Anisur Rahman, Associate Professor, Dept. of CSE  
+**Author:** Samin Jawad
 
 ---
 
